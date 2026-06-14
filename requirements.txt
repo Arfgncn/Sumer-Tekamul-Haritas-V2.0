@@ -1,0 +1,9 @@
+streamlit>=1.35
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+Pillow>=10.0
+python-dateutil>=2.8
+pyswisseph==2.10.3.2
+reportlab>=4.0
+fpdf2>=2.7
